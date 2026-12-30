@@ -28,7 +28,7 @@
 
 I'm a final-year B.Tech student in Mathematics and Data Science at **MANIT Bhopal**, passionate about building intelligent, reliable and scalable software systems.
 
-- 🎓 Class of 2027 | CGPA: **8.35/10**
+- 🎓 Class of 2027 | CGPA: **8.4/10**
 - 💻 AI, Backend and Full-Stack Engineering
 - 🤖 AI Agents, Agentic RAG, LLMs and Tool Calling
 - ⚡ Distributed Systems, REST APIs and Real-Time Applications
