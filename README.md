@@ -1,4 +1,3 @@
-## Hi there 👋
 <h1 align="center">Hi 👋, I'm Divyansh Malviya</h1>
 <h3 align="center">Software Engineer | AI & Full-Stack Developer | LeetCode Guardian (2658) | MANIT Bhopal '27</h3>
 
